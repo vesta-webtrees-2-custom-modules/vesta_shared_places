@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: vesta 1.0\n"
 "Report-Msgid-Bugs-To: ric@richard-cissee.de\n"
 "POT-Creation-Date: 2026-07-26 17:42+0200\n"
-"PO-Revision-Date: 2026-12-21 06:33+0000\n"
+"PO-Revision-Date: 2026-12-21 07:51+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/vesta-webtrees-"
@@ -136,7 +136,7 @@ msgstr "Filtrera till unika delade platser"
 
 #: SharedPlacesModule.php:500
 msgid "GOV id for type of location"
-msgstr "GOV id för typ av lokalisering"
+msgstr "GOV-ID för platstyp"
 
 #: resources/views/lists/locations-table.phtml:53
 msgid "GOV id?"
