@@ -8,15 +8,17 @@ msgstr ""
 "Project-Id-Version: vesta 1.0\n"
 "Report-Msgid-Bugs-To: ric@richard-cissee.de\n"
 "POT-Creation-Date: 2026-07-26 17:42+0200\n"
-"PO-Revision-Date: 2024-08-04 20:09+0000\n"
-"Last-Translator: tygyh <jonis9898@hotmail.com>\n"
-"Language-Team: Swedish <https://hosted.weblate.org/projects/vesta-webtrees-custom-modules/vesta-shared-places/sv/>\n"
+"PO-Revision-Date: 2026-12-21 06:33+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/vesta-webtrees-"
+"custom-modules/vesta-shared-places/sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.7-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: patchedWebtrees/Http/RequestHandlers/CreateSharedPlaceAction.php:61
 #, php-format
@@ -120,6 +122,7 @@ msgstr "Förbättra befintliga delade platser med trädoberoende data"
 #, php-format
 msgid "Facts and events of this shared place are displayed on the %1$s tab."
 msgstr ""
+"Uppgifter och händelser för den här delade platsen visas på fliken %1$s."
 
 #. I18N: Module Configuration
 #: SharedPlacesModuleTrait.php:231
